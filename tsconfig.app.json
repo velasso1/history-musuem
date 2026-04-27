@@ -6,9 +6,9 @@
 
     /* Linting */
     "noUnusedLocals": true,
-    "noUnusedParameters": true
-    // "erasableSyntaxOnly": true,
-    // "noFallthroughCasesInSwitch": true
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
   },
   "include": [
     "src/**/*.ts",
